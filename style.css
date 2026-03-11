@@ -1,0 +1,48 @@
+body{margin:0;font-family:Arial;color:#fff}
+.bgVideo{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:-1}
+
+.glass{background:rgba(255,255,255,.12);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.25);border-radius:14px}
+
+.navbar{display:flex;justify-content:space-between;padding:14px 28px;margin:14px}
+button{cursor:pointer}
+
+.homeSection{padding:30px}
+.center{text-align:center}
+
+.movies{
+    display:flex;
+    justify-content:space-between;
+    padding:0 40px;
+    margin-bottom:35px;
+}
+
+.movieCard{width:180px;position:relative;background:rgba(0,0,0,.6);border-radius:12px;overflow:hidden}
+.movieCard img{width:100%;height:260px;object-fit:cover}
+.movieCard p{text-align:center;margin:8px 0}
+
+.hoverBtn{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.6);opacity:0}
+.movieCard:hover .hoverBtn{opacity:1}
+
+.footer{margin-top:40px;position:relative}
+.footer .info{opacity:0;position:absolute;background:rgba(0,0,0,.6);padding:8px 12px;border-radius:8px}
+.footer .contact:hover + .info{opacity:1}
+
+.seatSection{padding:30px}
+.hide{display:none}
+
+.seatLayout{display:flex;gap:40px}
+.screenBar{background:#777;padding:10px;text-align:center;margin-bottom:18px}
+
+.seatWrap{display:flex}
+.rowTags{display:flex;flex-direction:column;gap:18px;margin-right:10px}
+
+.seatGrid{display:grid;grid-template-columns:repeat(8,32px);gap:10px}
+.rowTags{gap:44px}
+
+.seatBox{width:32px;height:32px;border:2px solid #fff;border-radius:6px;cursor:pointer}
+.seatBox.active{background:#22c55e;box-shadow:0 0 10px #22c55e,0 0 18px #22c55e}
+
+.summary{padding:20px;width:260px}
+
+.confirmBox{margin-top:20px;background:#16a34a;padding:14px;border-radius:10px}

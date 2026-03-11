@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cinema Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<video class="bgVideo" autoplay muted loop playsinline>
+<source src="assets/video/background.mp4">
+</video>
+
+<div class="overlay"></div>
+
+<audio id="bgAudio" loop>
+<source src="assets/audio/cinematic.mp3">
+</audio>
+
+<header class="navbar glass">
+<div class="brand">🎬 CINEMA</div>
+<div class="navBtns">
+<button id="audioBtn">🔇</button>
+</div>
+
+</header>
+
+<section class="homeSection">
+<h2 class="center">Now Showing</h2>
+
+<h3>Anime</h3>
+<div class="movies">
+<div class="movieCard" data-key="anime1"><img src="assets/images/anime1.jpg"><div class="hoverBtn">BOOK NOW</div><p>Your Name</p></div>
+<div class="movieCard" data-key="anime2"><img src="assets/images/anime2.jpg"><div class="hoverBtn">BOOK NOW</div><p>Mugen Train</p></div>
+<div class="movieCard" data-key="anime3"><img src="assets/images/anime3.jpg"><div class="hoverBtn">BOOK NOW</div><p>Suzume</p></div>
+</div>
+
+<h3>Hollywood</h3>
+<div class="movies">
+<div class="movieCard" data-key="hollywood1"><img src="assets/images/hollywood1.jpg"><div class="hoverBtn">BOOK NOW</div><p>Interstellar</p></div>
+<div class="movieCard" data-key="hollywood2"><img src="assets/images/hollywood2.jpg"><div class="hoverBtn">BOOK NOW</div><p>Inception</p></div>
+<div class="movieCard" data-key="hollywood3"><img src="assets/images/hollywood3.jpg"><div class="hoverBtn">BOOK NOW</div><p>Avatar</p></div>
+</div>
+
+<h3>Bollywood</h3>
+<div class="movies">
+<div class="movieCard" data-key="bollywood1"><img src="assets/images/bollywood1.jpg"><div class="hoverBtn">BOOK NOW</div><p>3 Idiots</p></div>
+<div class="movieCard" data-key="bollywood2"><img src="assets/images/bollywood2.jpg"><div class="hoverBtn">BOOK NOW</div><p>Dangal</p></div>
+<div class="movieCard" data-key="bollywood3"><img src="assets/images/bollywood3.jpg"><div class="hoverBtn">BOOK NOW</div><p>Jawan</p></div>
+</div>
+
+<footer class="footer">
+<span class="contact">Contact</span>
+<div class="info">cinema@example.com | +91 9XXXXXXXXX</div>
+</footer>
+
+</section>
+
+<section class="seatSection hide">
+
+<button class="backBtn">← Home</button>
+
+<div class="seatLayout">
+
+<div>
+<div class="screenBar">SCREEN</div>
+
+<div class="seatWrap">
+<div class="rowTags">
+<span>A</span><span>B</span><span>C</span><span>D</span><span>E</span>
+</div>
+<div class="seatGrid"></div>
+</div>
+</div>
+
+<div class="summary glass">
+<h3>Ticket Summary</h3>
+<p class="movieLine"></p>
+<p class="seatLine"></p>
+<p class="rateLine"></p>
+<p class="totalLine"></p>
+<p class="hint">Press ENTER to confirm booking</p>
+</div>
+
+</div>
+
+<div class="confirmBox hide">
+<p>✔ Booking Confirmed</p>
+<p>Offline Payment at Theater</p>
+<p class="finalAmount"></p>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+
+</html>
